@@ -4,7 +4,7 @@
   const STORAGE_KEY = 'bacon-calc-state';
   const THEME_KEY = 'bacon-theme';
 
-  // Fixed cure ratios — these don't change batch to batch.
+  // Fixed cure ratios – these don't change batch to batch.
   const RATIOS = [
     { id: 'salt', label: 'Sea salt', pct: 2.5, note: 'The base cure.' },
     { id: 'sugar', label: 'Demerara sugar', pct: 2, note: 'Takes the edge off the salt.' },
@@ -13,7 +13,7 @@
 
   const SPICES = [
     { label: 'Core', note: 'Black and pink peppercorns, cracked.' },
-    { label: 'Winter', note: 'Cinnamon, cloves, and allspice, whole — allspice gently cracked open.' },
+    { label: 'Winter', note: 'Cinnamon, cloves, and allspice, whole – allspice gently cracked open.' },
     { label: 'Summer', note: '1 clove of garlic, smashed, plus a shake of chilli flakes.' },
   ];
 
@@ -93,7 +93,7 @@
 
   <div class="panel">
     <h2>Pork belly weight</h2>
-    <p class="weight-note">Rind off, trimmed — weigh it after trimming, not before.</p>
+    <p class="weight-note">Rind off, trimmed – weigh it after trimming, not before.</p>
     <div class="weight-row">
       <input type="number" min="0" step="1" bind:value={weight} aria-label="Weight" />
       <select bind:value={unit} aria-label="Unit">
@@ -120,7 +120,7 @@
   </div>
 
   <div class="panel">
-    <h2>Spices — unweighed, eyeball it</h2>
+    <h2>Spices – unweighed, eyeball it</h2>
     <div class="spice-list">
       {#each SPICES as s}
         <div class="spice-row">
@@ -165,7 +165,7 @@
   </div>
 
   <div class="warning">
-    <strong>Weigh Prague Powder #2 precisely.</strong> It's a sodium nitrite + sodium nitrate blend — not interchangeable with Cure #1 or table salt. Use a scale accurate to 0.1g, cure in the fridge (≈2–4°C) for the time appropriate to your belly's thickness, and rinse before cooking. Cross-check against a trusted curing reference before relying on this for a first cure.
+    <strong>Weigh Prague Powder #2 precisely.</strong> It's a sodium nitrite + sodium nitrate blend – not interchangeable with Cure #1 or table salt. Use a scale accurate to 0.1g, cure in the fridge (≈2–4°C) for the time appropriate to your belly's thickness, and rinse before cooking. Cross-check against a trusted curing reference before relying on this for a first cure.
   </div>
 
   <footer>
