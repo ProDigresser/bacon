@@ -80,8 +80,12 @@ input[type="number"]:focus, select:focus { outline:none; border-color:var(--pink
 .result-row .amount { font-family:var(--bubble); font-size:1.25rem; color:var(--pink); }
 .result-total { display:flex; justify-content:space-between; margin-top:.6rem; padding-top:1rem; border-top:2px solid var(--line); font-weight:800; font-size:1.1rem; }
 
+.actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+
 .button { display:inline-flex; align-items:center; gap:.4rem; padding:.8rem 1.3rem; background:var(--yellow); color:var(--yellow-ink); border:none; border-radius:999px; text-decoration:none; font:800 .88rem var(--sans); cursor:pointer; box-shadow:0 6px 0 rgba(0,0,0,.08); transition:transform .12s, box-shadow .12s; }
 .button:hover { transform:translateY(2px); box-shadow:0 3px 0 rgba(0,0,0,.08); }
+.button-ghost { padding:calc(.8rem - 2px) calc(1.3rem - 2px); background:transparent; color:var(--pink); border:2px solid var(--pink); box-shadow:none; }
+.button-ghost:hover { transform:translateY(2px); box-shadow:none; background:var(--pink); color:#fff; }
 
 .warning { margin-top:1.5rem; padding:1.1rem 1.3rem; background:var(--card); border:2px solid var(--pink); border-radius:20px; font-size:.86rem; line-height:1.55; color:var(--ink); }
 .warning strong { color:var(--pink); }

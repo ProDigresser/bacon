@@ -159,7 +159,10 @@
     </div>
   </div>
 
-  <button class="button" onclick={resetWeight}>Reset weight</button>
+  <div class="actions">
+    <button class="button" onclick={resetWeight}>Reset weight</button>
+    <a class="button button-ghost" href="https://github.com/ProDigresser/bacon/issues" target="_blank" rel="noopener noreferrer">Leave a review</a>
+  </div>
 
   <div class="warning">
     <strong>Weigh Prague Powder #2 precisely.</strong> It's a sodium nitrite + sodium nitrate blend — not interchangeable with Cure #1 or table salt. Use a scale accurate to 0.1g, cure in the fridge (≈2–4°C) for the time appropriate to your belly's thickness, and rinse before cooking. Cross-check against a trusted curing reference before relying on this for a first cure.
