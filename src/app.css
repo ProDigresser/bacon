@@ -97,5 +97,5 @@ footer { display:flex; justify-content:space-between; align-items:center; gap:1r
 @media (max-width:520px) {
   .site-header { height:84px; }
   .panel { padding:1.3rem 1.2rem; border-radius:22px; }
-  .season-toggle { flex-direction:column; }
+  .spice-row { flex-direction:column; align-items:flex-start; gap:.35rem; }
 }
