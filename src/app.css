@@ -70,7 +70,6 @@ input[type="number"]:focus, select:focus { outline:none; border-color:var(--pink
   background:var(--pink); color:#fff; border-radius:999px; font-family:var(--bubble); font-size:.9rem; font-weight:600;
 }
 
-.results { padding-top:.2rem; }
 .results-head { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin:0 0 1.1rem; }
 .results-head h2 { margin:0; }
 .weight-badge { flex:none; font-family:var(--bubble); font-size:1.05rem; line-height:1.2; color:var(--pink); }
