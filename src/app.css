@@ -11,6 +11,9 @@
   :root:not([data-theme]) { --ink:#fbe6d8; --paper:#22140f; --card:#2c1b14; --pink:#ff8fa3; --yellow:#ffd166; --yellow-ink:#2c1b14; --winter:#8ec9f2; --winter-ink:#10202b; --summer:#ffab6b; --summer-ink:#2c1b0a; --line:rgba(251,230,216,.2); --muted:rgba(251,230,216,.62); }
 }
 
+/* Theme switch: replace the default crossfade with the circular reveal driven from App.svelte. */
+::view-transition-old(root), ::view-transition-new(root) { animation:none; mix-blend-mode:normal; }
+
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body {

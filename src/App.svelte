@@ -66,6 +66,26 @@
     if (themeColor) themeColor.content = colours.paper;
     if (persist) localStorage.setItem(THEME_KEY, next);
   }
+
+  // Reveal the new theme in a circle growing out from the clicked button.
+  function pickTheme(next, event) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (next === theme || !document.startViewTransition || reduceMotion) {
+      applyTheme(next, true);
+      return;
+    }
+    const rect = event.currentTarget.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    const transition = document.startViewTransition(() => applyTheme(next, true));
+    transition.ready.then(() => {
+      document.documentElement.animate(
+        { clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        { duration: 500, easing: 'cubic-bezier(.4, 0, .2, 1)', pseudoElement: '::view-transition-new(root)' },
+      );
+    });
+  }
   $effect(() => {
     const saved = localStorage.getItem(THEME_KEY);
     const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
@@ -82,8 +102,8 @@
   <header class="site-header">
     <a class="wordmark" href="https://laurencewalshe.dev/">bacon<span class="dot">.</span></a>
     <div class="theme-sampler" aria-label="Colour mode">
-      <button type="button" aria-pressed={theme === 'brunch'} onclick={() => applyTheme('brunch', true)}>Brunch</button>
-      <button type="button" aria-pressed={theme === 'griddle'} onclick={() => applyTheme('griddle', true)}>Griddle</button>
+      <button type="button" aria-pressed={theme === 'brunch'} onclick={(e) => pickTheme('brunch', e)}>Brunch</button>
+      <button type="button" aria-pressed={theme === 'griddle'} onclick={(e) => pickTheme('griddle', e)}>Griddle</button>
     </div>
   </header>
 
